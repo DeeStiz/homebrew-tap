@@ -10,13 +10,13 @@ end
 class Quench < Formula
   desc "Run language models on Apple silicon and serve them to your apps"
   homepage "https://github.com/DeeStiz/quench"
-  url "https://github.com/DeeStiz/quench/releases/download/v0.2.0/quench-v0.2.0-macos-arm64.tar.gz"
-  sha256 "4f1c4d6153189d9baea279a966020d12a9845dcf27d3867927a47ff959c7ab37"
+  url "https://github.com/DeeStiz/quench/releases/download/v0.3.0/quench-v0.3.0-macos-arm64.tar.gz"
+  sha256 "e4075ccf0438c036a6d9f7deba70e2f9d17e5b73f6d8c83e9e74fb4056076bf1"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/DeeStiz/quench/releases/download/v0.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "2a93841e2252a99fdd8fcd73ccae850e615bcfea5447e2a7165b0da1229867e9"
+    root_url "https://github.com/DeeStiz/quench/releases/download/v0.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "f437e0e32bc14e23f271b086a919d38131c56ce7b42e6dfd9cd03cd1a0fbdd6d"
   end
 
   depends_on arch: :arm64
