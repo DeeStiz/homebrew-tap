@@ -16,7 +16,8 @@ class Quench < Formula
 
   bottle do
     root_url "https://github.com/DeeStiz/quench/releases/download/v0.3.2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "dda83d6039a805507bd5e8449b2773176335fb3834311678b36bda5f3b3695ab"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "71b8d60cf03b537db09ab2a47f9567413053b2f4a938e23dc2c07a4d4d0fd6f9"
   end
 
   depends_on arch: :arm64
