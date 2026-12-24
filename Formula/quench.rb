@@ -10,13 +10,13 @@ end
 class Quench < Formula
   desc "Run language models on Apple silicon and serve them to your apps"
   homepage "https://github.com/DeeStiz/quench"
-  url "https://github.com/DeeStiz/quench/releases/download/v0.3.0/quench-v0.3.0-macos-arm64.tar.gz"
-  sha256 "e4075ccf0438c036a6d9f7deba70e2f9d17e5b73f6d8c83e9e74fb4056076bf1"
+  url "https://github.com/DeeStiz/quench/releases/download/v0.3.1/quench-v0.3.1-macos-arm64.tar.gz"
+  sha256 "f33972f7bd54ddeae7c50739caff279bd0d19c1f0553786d212b9a4b0d69e322"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/DeeStiz/quench/releases/download/v0.3.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "f437e0e32bc14e23f271b086a919d38131c56ce7b42e6dfd9cd03cd1a0fbdd6d"
+    root_url "https://github.com/DeeStiz/quench/releases/download/v0.3.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "c3109ef5d0d7f96db1e0f58797dbef71420ecc2ffda536b79daa54f6971cc214"
   end
 
   depends_on arch: :arm64
@@ -31,7 +31,9 @@ class Quench < Formula
 
   def caveats
     <<~TEXT
-      Download a model with hf (brew install hf), then ask it something:
+      See which models you have, including those of LM Studio and the Hugging Face cache:
+        quench list
+      If there are none, download one with hf (brew install hf), then ask it something:
         hf download mlx-community/Qwen3.5-4B-4bit --local-dir ~/.quench/models/Qwen3.5-4B-4bit
         quench run Qwen3.5-4B-4bit "Why is the sky blue?"
     TEXT
